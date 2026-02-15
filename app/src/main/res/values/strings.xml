@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Bakery V21</string>
+    <string name="some1">+</string>
+    <string name="inserir">Inserir:</string>
+    <string name="some2">+</string>
+    <string name="quantidade">Quantidade:</string>
+    <string name="some3">-</string>
+    <string name="ok">OK</string>
+    <string name="ok2">OK</string>
+    <string name="mudar">Mudar</string>
+    <string name="remover">Remover</string>
+    <string name="add_produto">ADD Produto</string>
+    <string name="nome_do_produto">Nome do Produto</string>
+</resources>
