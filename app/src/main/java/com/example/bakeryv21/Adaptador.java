@@ -42,8 +42,8 @@ public class Adaptador extends RecyclerView.Adapter<Adaptador.NossoViewHolder> {
         public NossoViewHolder(@NonNull View itemView) {
             super(itemView);
 
-            //mTextViewNome = itemView.findViewById(R.id.textView);
-            //mTextViewInfo = itemView.findViewById(R.id.textView2);
+            mTextViewNome = itemView.findViewById(R.id.textView);
+            mTextViewInfo = itemView.findViewById(R.id.textView2);
         }
     }
 
