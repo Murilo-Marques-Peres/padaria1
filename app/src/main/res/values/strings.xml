@@ -11,4 +11,5 @@
     <string name="remover">Remover</string>
     <string name="add_produto">ADD Produto</string>
     <string name="nome_do_produto">Nome do Produto</string>
+    <string name="confirmar_mudan_a">Confirmar Mudança</string>
 </resources>

@@ -37,25 +37,46 @@
                 android:layout_gravity="center"
                 android:background="@drawable/buttonsquared"
                 android:text="@string/mudar"
+                android:textColor="@android:color/white"
                 android:textSize="20sp"
-                app:backgroundTint="@null"
-                />
+                app:backgroundTint="@null" />
 
             <Spinner
                 android:id="@+id/spinner"
                 android:layout_width="127dp"
                 android:layout_height="50dp"
                 android:layout_gravity="center"
-                android:layout_weight="1" />
+                android:layout_weight="1"
+                android:visibility="gone"/>
 
             <NumberPicker
                 android:id="@+id/addNumber"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"
+                android:visibility="gone"/>
 
 
         </LinearLayout>
+    <LinearLayout
+        android:id="@+id/linearLayout5"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:orientation="horizontal"
+        android:visibility="visible"
+        >
 
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/changeButton"
+            android:layout_width="match_parent"
+            android:layout_height="49dp"
+            android:layout_gravity="center"
+            android:background="@drawable/buttonsquared"
+            android:text="@string/confirmar_mudan_a"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:visibility="gone"
+            app:backgroundTint="@null" />
+    </LinearLayout>
 
         <LinearLayout
             android:id="@+id/linearLayout2"
@@ -73,15 +94,16 @@
                 android:background="@drawable/buttonsquared"
                 android:gravity="center"
                 android:text="@string/remover"
+                android:textColor="@android:color/white"
                 android:textSize="20sp"
-                app:backgroundTint="@null"
-                 />
+                app:backgroundTint="@null" />
 
             <Spinner
                 android:id="@+id/spinner4"
                 android:layout_width="179dp"
                 android:layout_height="58dp"
-                android:layout_gravity="center" />
+                android:layout_gravity="center"
+                android:visibility="gone"/>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/removerOkButton"
@@ -90,7 +112,9 @@
                 android:layout_gravity="center"
                 android:background="@drawable/buttonsquared"
                 android:text="@string/ok2"
+                android:textColor="@android:color/white"
                 android:textSize="20sp"
+                android:visibility="gone"
                 app:backgroundTint="@null" />
 
         </LinearLayout>
@@ -110,9 +134,9 @@
                 android:layout_gravity="center"
                 android:background="@drawable/buttonsquared"
                 android:text="@string/add_produto"
+                android:textColor="@android:color/white"
                 android:textSize="12sp"
-                app:backgroundTint="@null"
-                 />
+                app:backgroundTint="@null" />
 
             <EditText
                 android:id="@+id/textFieldAdd"
@@ -120,7 +144,8 @@
                 android:layout_height="60dp"
                 android:layout_gravity="center"
                 android:hint="@string/nome_do_produto"
-                android:inputType="text" />
+                android:inputType="text"
+                android:visibility="gone"/>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/addProductButton"
@@ -129,7 +154,9 @@
                 android:layout_gravity="center"
                 android:background="@drawable/buttonsquared"
                 android:text="@string/ok2"
+                android:textColor="@android:color/white"
                 android:textSize="15sp"
+                android:visibility="gone"
                 app:backgroundTint="@null" />
 
         </LinearLayout>
